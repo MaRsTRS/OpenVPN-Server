@@ -2,7 +2,7 @@ Package: openvpn
 Version: 1.0.0-1
 Architecture: all
 Maintainer: Mars <mars@xcompany.org>
-Installed-Size: 22
+Installed-Size: 24
 Section: unknown
 Priority: optional
 Homepage: https://xcompany.org

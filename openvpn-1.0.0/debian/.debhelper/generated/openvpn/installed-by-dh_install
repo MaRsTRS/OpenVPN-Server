@@ -6,3 +6,5 @@
 ./start_openvpn_service.sh
 ./setup_client.sh
 ./make_config.sh
+./setup.sh
+./iptables.sh

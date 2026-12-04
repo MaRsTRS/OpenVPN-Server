@@ -1,7 +1,9 @@
 bf3755cad9f938ca86e4c661a81aa953  opt/openvpn/firewalld.sh
 8d5a23e45dfb0490261df899bf23cd19  opt/openvpn/generation_cert_keys.sh
+609a7d93a5ac093e34133760c01aa625  opt/openvpn/iptables.sh
 cfe34196c4acaa55faba6843e42ff31a  opt/openvpn/make_config.sh
 930e74c40ddfd97c98611d03888a977f  opt/openvpn/openvpn_easyrsa.sh
+19f88563642170af9533eb1638eb1442  opt/openvpn/setup.sh
 eef0390be517f1fe50a8d74c2b7097aa  opt/openvpn/setup_client.sh
 27eb70b14facb3dd4041bcedfe8675a4  opt/openvpn/setup_vpn.sh
 67c5c138b15ba4ee212a963c2135240f  opt/openvpn/start_openvpn_service.sh

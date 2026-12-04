@@ -6,4 +6,6 @@ setup_vpn.sh			opt/openvpn
 start_openvpn_service.sh 	opt/openvpn
 setup_client.sh			opt/openvpn
 make_config.sh			opt/openvpn
+setup.sh			opt/openvpn
+iptables.sh			opt/openvpn
 
