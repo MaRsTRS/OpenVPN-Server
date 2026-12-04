@@ -1,0 +1,5 @@
+openvpn (1.0.0-1) UNRELEASED; urgency=medium
+
+  * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+
+ -- Mars <mars@xcompany.org>  Fri, 04 Dec 2026 07:46:18 +0000

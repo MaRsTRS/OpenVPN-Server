@@ -1,0 +1,10 @@
+bf3755cad9f938ca86e4c661a81aa953  opt/openvpn/firewalld.sh
+8d5a23e45dfb0490261df899bf23cd19  opt/openvpn/generation_cert_keys.sh
+cfe34196c4acaa55faba6843e42ff31a  opt/openvpn/make_config.sh
+930e74c40ddfd97c98611d03888a977f  opt/openvpn/openvpn_easyrsa.sh
+eef0390be517f1fe50a8d74c2b7097aa  opt/openvpn/setup_client.sh
+27eb70b14facb3dd4041bcedfe8675a4  opt/openvpn/setup_vpn.sh
+67c5c138b15ba4ee212a963c2135240f  opt/openvpn/start_openvpn_service.sh
+62c4a221e07ddffe49b34ded82a73bd5  opt/openvpn/tls_crypto_vpn.sh
+d98cf3588327056e65937a77ce3744a2  usr/share/doc/openvpn/changelog.Debian.gz
+f89c9f745e1ae8603d77d501a20c0a5a  usr/share/doc/openvpn/copyright
