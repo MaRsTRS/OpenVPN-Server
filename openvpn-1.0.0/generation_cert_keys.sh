@@ -19,11 +19,12 @@ fi
 # Copy all files at destination folder
 #cp ~/easy-rsa/ta.key $destination_folder
 find ~/easy-rsa -type f \( -name 'ta.key' -o -name 'ca.crt' \) -exec cp {} $destination_folder \; 
+find ~/easy-rsa -type f -name 'client-1.crt' -exec cp {} $destination_folder \;
 
 if [ $? == 0 ]; then
 
 	echo "All files allright copy at $destination_folder..."
 fi	
-sudo chown mars:mars ~/clients/keys/*
+#sudo chown mars:mars ~/clients/keys/*
 
 

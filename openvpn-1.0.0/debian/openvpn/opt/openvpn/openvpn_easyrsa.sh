@@ -11,7 +11,7 @@ cd ~/easy-rsa
 
 if [ -f $server_key ]; then
        	echo "Server key exist at $server_key!"
-       	exit 0
+       	
 else	
 	./easyrsa gen-req server	
 	sudo cp $server_key /etc/openvpn/server/

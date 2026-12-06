@@ -2,10 +2,9 @@ firewalld.sh         		opt/openvpn
 openvpn_easyrsa.sh   		opt/openvpn
 tls_crypto_vpn.sh		opt/openvpn
 generation_cert_keys.sh		opt/openvpn
-setup_vpn.sh			opt/openvpn
 start_openvpn_service.sh 	opt/openvpn
-setup_client.sh			opt/openvpn
 make_config.sh			opt/openvpn
 setup.sh			opt/openvpn
 iptables.sh			opt/openvpn
-
+client.conf			opt/openvpn
+server.conf			opt/openvpn

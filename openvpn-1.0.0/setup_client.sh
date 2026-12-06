@@ -1,36 +1,36 @@
 #!/bin/bash
 
-set -e
+#set -e
 
-dir_source=/usr/share/doc/openvpn/examples/sample-config-files/
-dir_destination=/home/$USER/clients/
-replace_conf=$dir_destination/client.conf
+#dir_source=/usr/share/doc/openvpn/examples/sample-config-files/
+#dir_destination=/home/$USER/clients/
+#replace_conf=$dir_destination/client.conf
 
-if [ ! -f $dir_source/client.conf ]; then
-	echo "Configure file is non exist at $dir_source... Please check config files openvpn-server"
-	exit 0
-else	
-	mkdir -p ~/clients/files
-	sudo cp $dir_source/client.conf $dir_destination
-	echo "Config file allright copy at $dir_destination..."	
+#if [ ! -f $dir_source/client.conf ]; then
+#	echo "Configure file is non exist at $dir_source... Please check config files openvpn-server"
+#	exit 0
+#else	
+#	mkdir -p ~/clients/files
+#	sudo cp $dir_source/client.conf $dir_destination
+#	echo "Config file allright copy at $dir_destination..."	
 
-fi
+#fi
 
 # Add and replace configure at client.conf
 
-sudo sed -i 's/;tls-crypt ta.key 1/tls-crypt ta.key 1/' $replace_conf
+#sudo sed -i 's/;tls-crypt ta.key 1/tls-crypt ta.key 1/' $replace_conf
 
-sudo sed -i 's/cipher AES-256-CBC/;cipher AES-256-CBC/' $replace_conf
-sudo sed -i '/;cipher AES-256-CBC/a\cipher AES-256-GCM' $replace_conf
-sudo sed -i '/cipher AES-256-GCM/a\auth SHA256' $replace_conf
-sudo sed -i '/auth SHA256/a\key-direction 1' $replace_conf
+#sudo sed -i 's/cipher AES-256-CBC/;cipher AES-256-CBC/' $replace_conf
+#sudo sed -i '/;cipher AES-256-CBC/a\cipher AES-256-GCM' $replace_conf
+#sudo sed -i '/cipher AES-256-GCM/a\auth SHA256' $replace_conf
+#sudo sed -i '/auth SHA256/a\key-direction 1' $replace_conf
 
-sudo sed -i 's/;user nobody/user nobody/' $replace_conf
-sudo sed -i 's/;group nobody/group nobody/' $replace_conf
+#sudo sed -i 's/;user nobody/user nobody/' $replace_conf
+#sudo sed -i 's/;group nobody/group nobody/' $replace_conf
 
-sudo sed -i 's/ca ca.crt/;ca ca.crt/' $replace_conf
-sudo sed -i 's/cert client.crt/;cert client.crt/' $replace_conf
-sudo sed -i 's/key client.key/;key client.key/' $replace_conf
+#sudo sed -i 's/ca ca.crt/;ca ca.crt/' $replace_conf
+#sudo sed -i 's/cert client.crt/;cert client.crt/' $replace_conf
+#sudo sed -i 's/key client.key/;key client.key/' $replace_conf
 
 
 # Add strings for linux-clients
