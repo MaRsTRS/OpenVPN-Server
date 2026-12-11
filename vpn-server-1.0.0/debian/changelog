@@ -1,0 +1,5 @@
+vpn-server (1.0.9-1) UNRELEASED; urgency=medium
+
+  * Initial release Fix all version files and name vpn-server
+
+ -- Mars <mars@xcompany.org>  Sun, 06 Dec 2026 15:49:20 +0000

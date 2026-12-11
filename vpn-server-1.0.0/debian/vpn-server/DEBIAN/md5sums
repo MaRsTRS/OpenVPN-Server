@@ -1,0 +1,12 @@
+422d9e941328aac02d14b12fdd537e74  opt/vpn-server/client.conf
+bf3755cad9f938ca86e4c661a81aa953  opt/vpn-server/firewalld.sh
+af2be17f2f837d5ad85b968b85830f95  opt/vpn-server/generation_cert_keys.sh
+ca1f07b94c1a6bcf9944fdbd57a0137d  opt/vpn-server/iptables.sh
+156ecf6fe2e28ed643a376bb07bb9e01  opt/vpn-server/make_config.sh
+eddacda81f17526a8eebedd06d745e68  opt/vpn-server/openvpn_easyrsa.sh
+8420483aefe5b3b625ce8825d17876bb  opt/vpn-server/server.conf
+52795d26703ad5fe9713635079ab21af  opt/vpn-server/setup.sh
+67c5c138b15ba4ee212a963c2135240f  opt/vpn-server/start_openvpn_service.sh
+3642a3338a6a6d0b02d0b856a71d19d3  opt/vpn-server/tls_crypto_vpn.sh
+57ccf0ff6b2e6040036ce22d6ee0cb5c  usr/share/doc/vpn-server/changelog.Debian.gz
+55c5ed451e65c4b36661a6d61d8fcd4f  usr/share/doc/vpn-server/copyright
