@@ -3,15 +3,12 @@
 
 # Setup install script
 
-./firewalld.sh
-./openvpn_easyrsa.sh
-./tls_crypto_vpn.sh
-./generation_cert_keys.sh
-
-# Copy configure server file
-#sudo cp /opt/vpn-server/server.conf /etc/openvpn/server/
-#sudo cp /opt/vpn-server/client.conf ~/client/
-
-sudo ./iptables.sh
-./start_openvpn_service.sh
-./make_config.sh
+./install_files/firewalld.sh
+./install_files/openvpn_easyrsa.sh
+./install_files/tls_crypto_vpn.sh
+./install_files/generation_cert_keys.sh
+sudo ./install_files/setup_vpn_main_config.sh
+#./iptables.sh
+#./start_openvpn_service.sh
+#./setup_client_main_config.sh
+#./make_config.sh

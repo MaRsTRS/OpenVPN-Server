@@ -2,12 +2,7 @@
 
 # Start OpenVPN Service
 
-
-if [ $# -eq 0 ]; then
-	echo "Needed three arguments: interface protocol port"
-else
-	exit 0
-fi	
+	
 
 sed -i 's/#net.ipv4.ip_forward=1/net.ipv4.ip_forward/' /etc/sysctl.conf
 sudo sysctl -p

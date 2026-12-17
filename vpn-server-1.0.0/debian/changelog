@@ -1,5 +1,5 @@
-vpn-server (1.0.9-1) UNRELEASED; urgency=medium
+vpn-server (1.2.0-1) UNRELEASED; urgency=medium
 
-  * Initial release Fix all version files and name vpn-server
+  * Initial release rebuild all scripts add new configure for client,server
 
  -- Mars <mars@xcompany.org>  Sun, 06 Dec 2026 15:49:20 +0000

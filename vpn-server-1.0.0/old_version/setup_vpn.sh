@@ -4,16 +4,20 @@ set -e
 
 # Version for Yandex-Cloud
 
-dir_source=/opt/vpn-server/server.conf
-dir_destination=/etc/openvpn/server/
+dir_source=/usr/share/doc/openvpn/examples/sample-config-files/
+destination_folder=/etc/openvpn/server/server.conf
 
-sudo cp $dir_source $dir_destination
-
-
-
+if [ -f $destination_folder/server.conf ]; then
+	mv $destinationserver.conf 
 
 
-#Version for Linux_LTS
+
+
+
+
+
+
+# Old_Version for Linux_LTS
 
 #dir_source=/usr/share/doc/openvpn/examples/sample-config-files/
 #dir_destination=/etc/openvpn/server/

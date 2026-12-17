@@ -1,8 +1,8 @@
 Package: vpn-server
-Version: 1.0.9-1
+Version: 1.2.0-1
 Architecture: all
 Maintainer: Mars <mars@xcompany.org>
-Installed-Size: 34
+Installed-Size: 24
 Depends: openvpn
 Section: unknown
 Priority: optional

@@ -8,7 +8,7 @@ sudo apt install openvpn
 	
 
 if [ -f $dir_destination/server.crt ]; then
-       	echo "Server key exist at $dir_destination!"
+       	echo "Server key exist at $dir_destination"
        	
 else			
 	cd ~/easy-rsa
