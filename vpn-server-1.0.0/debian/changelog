@@ -1,5 +1,6 @@
-vpn-server (1.2.0-1) UNRELEASED; urgency=medium
+vpn-server (1.3.1-1) UNRELEASED; urgency=medium
 
   * Initial release rebuild all scripts add new configure for client,server
+    for Yandex-Cloud
 
  -- Mars <mars@xcompany.org>  Sun, 06 Dec 2026 15:49:20 +0000

@@ -1,11 +1,5 @@
 #!/bin/bash
 
-# Start OpenVPN Service
-
-	
-
-sed -i 's/#net.ipv4.ip_forward=1/net.ipv4.ip_forward/' /etc/sysctl.conf
-sudo sysctl -p
 
 # Access iptables rules
 
@@ -28,3 +22,6 @@ iptables -A FORWARD -i "$eth" -o tun+ -m state --state RELATED,ESTABLISHED -j AC
 #NAT the VPN client traffic to the internet
 iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o "$eth" -j MASQUERADE
 
+# Start OpenVPN Service
+sudo sed -i 's/#net.ipv4.ip_forward=1/net.ipv4.ip_forward/' /etc/sysctl.conf
+sudo sysctl -p

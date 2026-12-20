@@ -29,7 +29,7 @@ server 10.8.0.0 255.255.255.0
 push "redirect-gateway def1"
 ;push "dhcp-option DNS 1.1.1.1"
 
-chiper AES-256-GCM
+cipher AES-256-GCM
 auth SHA256
 keepalive 10 60
 persist-key

@@ -7,7 +7,7 @@
 ./openvpn_easyrsa.sh
 ./tls_crypto_vpn.sh
 ./generation_cert_keys.sh
-./setup_vpn_main_config.sh
+sudo ./setup_vpn_main_config.sh
 #./iptables.sh
 #./start_openvpn_service.sh
 #./setup_client_main_config.sh

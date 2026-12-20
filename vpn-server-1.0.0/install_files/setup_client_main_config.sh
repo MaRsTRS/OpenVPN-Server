@@ -12,9 +12,9 @@ if [ ! -f $destination_folder/client.conf ]; then
 	touch $destination_folder/client.conf
 
 else
-	mv $destination_folder/client.conf $destination_folder/client.bak
+	sudo mv $destination_folder/client.conf $destination_folder/client.bak
 	echo "old config save at $destination_folder"
-	touch $destination_folder
+	touch $destination_folder/client.conf
 fi
 
 cat > "$destination_folder/client.conf" <<EOF
@@ -36,7 +36,7 @@ resolv-retry infinite
 remote-cert-tls server
 nobind
 
-chiper AES-256-GCM
+cipher AES-256-GCM
 auth SHA256
 key-direction 1
 persist-key
